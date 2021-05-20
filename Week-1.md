@@ -1,4 +1,3 @@
-Welcome to the GSoC'21 @ FOSSology wiki!
 ## Meeting 0
 ### Orgnizer
 - Vasudev Maduri

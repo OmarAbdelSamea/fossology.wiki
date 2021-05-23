@@ -13,3 +13,48 @@
 ### Links
 - [Kubernetes PHP example](https://kubernetes.io/docs/tutorials/stateless-application/guestbook/)
 - [FOSSology job schedular wiki](https://github.com/fossology/fossology/wiki/Job-Scheduler)
+
+## Agents
+- unpack
+- ununpack
+- adj2nest
+- license analysis
+- buckets
+- engine-shell
+- pkgmetagetta
+- sqlagent
+- fo_notify
+- copyright
+- mimetype
+- nomos
+- pkgagent
+- delagent
+- wgetagent
+- debug
+- monk
+- monkbulk
+- ojo
+- decider
+- deciderjob
+- readmeoss
+- unifiedreport
+- reuser
+- spdx2
+- reportimport
+- softwareheritage
+- spasht
+
+## Agents Dependancy
+- adj2nest
+   - ununpack
+- decider
+   - nomos
+   - monk
+   - ojo
+   - monkbulk
+- deciderjob
+   - monkbulk
+- reuser
+   - nomos
+   - monk
+   - ojo (if required)

@@ -14,7 +14,7 @@
 - [Kubernetes PHP example](https://kubernetes.io/docs/tutorials/stateless-application/guestbook/)
 - [FOSSology job schedular wiki](https://github.com/fossology/fossology/wiki/Job-Scheduler)
 
-## Agents
+## All Agents mentioned in wiki
 - unpack
 - ununpack
 - adj2nest
@@ -43,6 +43,29 @@
 - reportimport
 - softwareheritage
 - spasht
+
+## Confirmed Agents from mentors
+- adj2nest
+- buckets
+- copyright
+- decider
+- deciderjob
+- delagent
+- mimetype
+- monk
+- monkbulk
+- nomos
+- ojo
+- pkgagent
+- readmeoss
+- reportimport
+- reuser
+- softwareheritage
+- spasht
+- spdx2
+- unifiedreport
+- ununpack
+- wgetagent
 
 ## Agents Dependancy
 - adj2nest

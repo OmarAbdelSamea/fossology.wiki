@@ -1,11 +1,11 @@
 ## Meeting 0
-### Orgnizer
+### Organizer
 - Vasudev Maduri
 ### Attendees
 - Gaurav Mishra
 - Omar AbdelSamea
 ### Outcomes
-- Gaurav shared an example project from kubernets wiki that uses PHP.
+- Gaurav shared an example project from Kubernetes wiki that uses PHP.
 - At this time the best start would be discovering the agents, scheduler and how they communicate.
 - Discussed the current Dockerfile implementation and how it's compared to the source install.
 - Before creating the new Dcokerfiles. A separate Dockerfile should be created for libraries and all libraries installation should be removed from all Dockerfiles.

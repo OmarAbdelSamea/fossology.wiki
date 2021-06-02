@@ -28,3 +28,14 @@
 ### Outcomes
 - Identifying Database and types of storage needed for FOSSology will be shifted to another week.
 - For week2 Creating a Dockerfile for three agents will be the main task.
+
+## Agents Dependacies Debian Pckages
+- monkbulk
+  - deciderjob
+- decider
+  - deciderjob
+- readmos
+  - copyright
+- softwareheritage
+  - ununpack
+  - wgetagent

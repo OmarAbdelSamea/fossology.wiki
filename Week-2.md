@@ -1,4 +1,3 @@
-# Week 2
 ## Meeting 0
 ### Organizer
 - Gaurav Mishra

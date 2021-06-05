@@ -51,16 +51,16 @@
 - Using _fossology:packages_ as base image in agents Dockerfile only the needed packages are copied and installed.
 #### Agents Dockerfile 
 - Base Image
-  - [packages](https://github.com/OmarAbdelSamea/fossology/blob/week2/Seperating-Agents/Dockerfiles/Dockerfile.pkg)
+  - [packages](https://github.com/OmarAbdelSamea/fossology/blob/OmarAbdelSamea/GSoC/Dockerfiles/Dockerfile.pkg)
 - This approach initially tested with four agent 
-  - [ununpack](https://github.com/OmarAbdelSamea/fossology/blob/week2/Seperating-Agents/Dockerfiles/Dockerfile.ununpack)
-  - [copyright](https://github.com/OmarAbdelSamea/fossology/blob/week2/Seperating-Agents/Dockerfiles/Dockerfile.copyright) 
-  - [nomos](https://github.com/OmarAbdelSamea/fossology/blob/week2/Seperating-Agents/Dockerfiles/Dockerfile.nomos)
-  - [pkgagent](https://github.com/OmarAbdelSamea/fossology/blob/week2/Seperating-Agents/Dockerfiles/Dockerfile.pkgagent)
+  - [ununpack](https://github.com/OmarAbdelSamea/fossology/blob/OmarAbdelSamea/GSoC/Dockerfiles/Dockerfile.ununpack)
+  - [copyright](https://github.com/OmarAbdelSamea/fossology/blob/OmarAbdelSamea/GSoC/Dockerfiles/Dockerfile.copyright) 
+  - [nomos](https://github.com/OmarAbdelSamea/fossology/blob/OmarAbdelSamea/GSoC/Dockerfiles/Dockerfile.nomos)
+  - [pkgagent](https://github.com/OmarAbdelSamea/fossology/blob/OmarAbdelSamea/GSoC/Dockerfiles/Dockerfile.pkgagent)
 #### web and scheduler
 - These Dockerfiles are only a concept
-  - [web](https://github.com/OmarAbdelSamea/fossology/blob/week2/Seperating-Agents/Dockerfiles/Dockerfile.web)
-  - [scheduler](https://github.com/OmarAbdelSamea/fossology/blob/week2/Seperating-Agents/Dockerfiles/Dockerfile.scheduler)
+  - [web](https://github.com/OmarAbdelSamea/fossology/blob/OmarAbdelSamea/GSoC/Dockerfiles/Dockerfile.web)
+  - [scheduler](https://github.com/OmarAbdelSamea/fossology/blob/OmarAbdelSamea/GSoC/Dockerfiles/Dockerfile.scheduler)
 
 ### Possible improvements 
 - fossology:packages image could be implemented with multistage build to reduce it's size

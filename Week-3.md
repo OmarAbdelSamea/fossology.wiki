@@ -31,3 +31,10 @@
 - The Database installed inside scheduler container is necessary for the scheduler to be installed but will not be used as the main database.
 - Another container will be used for the database using [postgresql](https://hub.docker.com/_/postgres) official docker image as a base image then the Database debian package will be installed to complete the configurations.
 - For week 3 Omar AbdelSamea (Me) Will be working on completing the scheduler Dockerfile and create the Database Dockerfile.
+
+## End of the week results 
+- Created adj2nest Dockerfile as it's a dependency for most agents.
+  - [adj2nest](https://github.com/OmarAbdelSamea/fossology/blob/OmarAbdelSamea/GSoC/Dockerfiles/Dockerfile.adj2nest)
+- installed and tested FOSSology database inside the scheduler container
+  - [scheduler](https://github.com/OmarAbdelSamea/fossology/blob/OmarAbdelSamea/GSoC/Dockerfiles/Dockerfile.scheduler)
+- Explored k8s services that can replace SSH.

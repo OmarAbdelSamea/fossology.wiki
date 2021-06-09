@@ -2,9 +2,9 @@
 ### Organizer
 - Gaurav Mishra
 
-### Attendees
 - Anupam Ghosh
 - Klaus Gmeinwieser
+- Ayush Bharadwaj
 - Vasudev Maduri
 - Kaushlendra Singh
 - Shreya Pratap

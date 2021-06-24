@@ -45,6 +45,6 @@
 
 ## End of the week results
 - Created a separate container for PostgreSQL database
-- Solved the issues between the scheduler and database, checked all missing dependencies for correct starting of all containers and configured the `docker-point.sh` to work with all the separate containers
+- Solved the issues between the scheduler and database, checked all missing dependencies for correct starting of all containers and configured the `docker-entrypoint.sh` to work with all the separate containers
 - Started a network using docker-compose with the new Dockerfiles between scheduler, UI and database.
 - Started the initial implantation of K8s cluster.

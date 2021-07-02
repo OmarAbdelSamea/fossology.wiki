@@ -15,10 +15,10 @@
 
 ## Meeting 0
 ### Organizer
-- Gaurav Mishra
+- Vasudev Maduri
 
 ### Attendees
-- Vasudev Maduri
+- Omar AbdelSamea
 
 ### Outcomes 
 - Discussed cluster architecture.

@@ -39,6 +39,6 @@
 Links: https://github.com/OmarAbdelSamea/fossology/tree/OmarAbdelSamea/GSoC/K8s/k8s
 ## Diagrams
 ### using ClusterIP with agents
-![image](https://user-images.githubusercontent.com/57943026/124268245-8cfde380-db39-11eb-88b1-e943d4f5f06f.png)
+![image](https://user-images.githubusercontent.com/57943026/124268824-58d6f280-db3a-11eb-85fd-e377f932ec8a.png)
 ### using headless services with agents
 ![image](https://user-images.githubusercontent.com/57943026/124268388-b9196480-db39-11eb-84c1-d5ebd57009e0.png)

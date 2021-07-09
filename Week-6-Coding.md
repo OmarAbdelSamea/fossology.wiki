@@ -24,19 +24,19 @@
 - Omar AbdelSamea
 
 ### Outcomes
-- Presented some enhancment adding a single service all agents.
-- Discussed the Scheduler Host problem and how it could be implmented in the next week.
+- Presented some enhancement on adding a single service for all agents.
+- Discussed the Scheduler Host problem and how it could be implemented in the next week.
 
 ## End of the week results
 - Implemented headless services instead of ClusterIP for each agent.
 - Used headless service for scheduler instead of ClusterIP.
 - Used ClusterIP with database instead of NodePort as the database doesn't need to be exposed.
 - Added Config Maps and Secrets for database.
-- Fixed a bug in Dockerfiles (debian package version was hard coded, solution was replacing version with *)
+- Fixed a bug in Dockerfiles (debian package version was hardcoded, solution was replacing version with *)
 - Enhanced scheduler Dockerfile, instead of installing web.deb to get chore-schema.dat just copied it from source code.
 - Used stateful set with database instead of deployment.
 
-Links: https://github.com/OmarAbdelSamea/fossology/tree/OmarAbdelSamea/GSoC/K8s/k8s
+Links: https://github.com/OmarAbdelSamea/fossology/tree/OmarAbdelSamea/GSoC/Microservices/k8s
 ## Diagrams
 ### using ClusterIP with agents
 ![image](https://user-images.githubusercontent.com/57943026/124268824-58d6f280-db3a-11eb-85fd-e377f932ec8a.png)

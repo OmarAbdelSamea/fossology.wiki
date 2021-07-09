@@ -43,5 +43,5 @@
 - Implemented service-account for scheduler to grant needed permission to run `kubectl exec`.
 
 ## Diagrams
-### Agent-Schedueler meta agents folder
+### Agent-Scheduler meta agents folder
 ![image](https://user-images.githubusercontent.com/57943026/125129821-4e9b9200-e100-11eb-9c5f-cc3d844968c9.png)

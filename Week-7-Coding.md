@@ -38,7 +38,7 @@
 #### Hot Fix
 - add o+rwx permissions to /root/.kube permission
 ## End of the week results
-- Initially implemented using `kubectl` instead of SSH on agent nomos with a fixed pod name and fixed command.
+- Initially implemented usage of `kubectl` instead of SSH on agent nomos with a fixed pod name and fixed command.
 - Implemented multistage build for `fossology:packages` base image bringing it down from 2.1GB to 10MB.
 - Implemented service-account for scheduler to grant needed permission to run `kubectl exec`.
 

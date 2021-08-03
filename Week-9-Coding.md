@@ -39,7 +39,7 @@
 ## End of the week result 
 - Succesfully scaned files using copyright and nomos (some hacks are applied to get it working)
 - Compared etcd vs redis and at the end etcd will be used
-- Started on migrating Hosts part from FOSSology conf to etcd by modfying `scheduler_foss_config` in [scheduler](https://github.com/OmarAbdelSamea/fossology/blob/OmarAbdelSamea/GSoC/Microservices/src/scheduler/agent/scheduler.c#L971)
+- Started migrating Hosts part from FOSSology conf to etcd by modfying `scheduler_foss_config` in [scheduler](https://github.com/OmarAbdelSamea/fossology/blob/OmarAbdelSamea/GSoC/Microservices/src/scheduler/agent/scheduler.c#L971)
 
 ## Diagrams and screenshots
 ### Interface between k8s, scheduler and etcd.

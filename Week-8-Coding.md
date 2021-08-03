@@ -1,4 +1,4 @@
-## Meeting 1
+## Meeting 0
 ### Organizer
 - Gaurav Mishra
 
@@ -35,3 +35,10 @@ to /usr/local/share/fossology/copyright/agent/copyright.conf
 - UI folder from agent is needed inside the web container otherwise it will not load it as a plugin.
 ##### Suggested solution
 - bundling UI folders of all agents in the fossology-web package.
+
+## End of the week results
+- Solved presented issues of agent spawning.
+- Applied some hacks to solve pending issues and proper solution will be provided later
+  - for agents conf, Agents folders are copied into the container.
+  - for web package missing UI folders, Agents folders are copied into the container.
+  

@@ -1,0 +1,36 @@
+## Meeting 0
+### Organizer
+- Gaurav Mishra
+
+### Attendees
+- Avinal Kumar
+- Vasudev Maduri
+- Anupam Ghosh
+- Omar AbdelSamea
+
+### Outcomes
+- Discussed the issue of agent UI folders, agent UI folders are present in each agent container. The web container can't access those folders. The discussed solution will be to bundle all UI folders in the web Debian package.
+- Presented integration of etcd in scheduler code after migrating the `Hosts` from `fossology.conf` to etcd.
+- Showed the structure of agent configuration in Json format.
+- Gaurav provided solution for agent UI issue for the current build system.
+
+
+## Meeting 1
+### Organizer
+- Gaurav Mishra
+
+### Attendees
+- Ayush Bharadwaj
+- Vasudev Maduri
+- Kaushlendra Singh
+- Shreya Pratap
+- Omar AbdelSamea
+
+### Outcomes
+- Showed a demo for a working system using hosts from etcd. 
+- Discussed the migration of agent configuration to etcd.
+
+## End of the week result 
+- Migrated Hosts from `fossology.conf` to etcd 
+  - [scheduler_foss_config](https://github.com/OmarAbdelSamea/fossology/blob/OmarAbdelSamea/GSoC/Microservices/src/scheduler/agent/scheduler.c#L971) in scheduler.c
+- Started on migrating agent configuration to etcd

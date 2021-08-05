@@ -3,6 +3,7 @@
 - Gaurav Mishra
 
 ### Attendees
+- Anupam Ghosh
 - Shaheem Azmal
 - Vasudev Maduri
 - Klaus Gmeinwieser
@@ -18,10 +19,15 @@
 - Gaurav Mishra
 
 ### Attendees
+### Organizer
+- Gaurav Mishra
+
+### Attendees
+- Anupam Ghosh
+- Vasudev
 - Ayush Bharadwaj
-- Vasudev Maduri
-- Kaushlendra Singh
-- Shreya Pratap
+- Shreya Singh
+- Kaushlendra Pratap Singh
 - Omar AbdelSamea
 
 ### Outcomes

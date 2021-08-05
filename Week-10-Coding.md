@@ -3,9 +3,11 @@
 - Gaurav Mishra
 
 ### Attendees
-- Avinal Kumar
-- Vasudev Maduri
 - Anupam Ghosh
+- Vasudev
+- Ayush Bharadwaj
+- Shreya Singh
+- Kaushlendra Pratap Singh
 - Omar AbdelSamea
 
 ### Outcomes

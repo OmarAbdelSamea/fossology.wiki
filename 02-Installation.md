@@ -11,7 +11,7 @@
      2. run `docker load -i fossology_images.tar`
    - Option 2
      1. `cd Docker`
-     2. Build all docker images. the list of all docker images will be found in [Docker Images](https://github.com/OmarAbdelSamea/fossology/wiki/17-List-of-Docker-Images) wiki page
+     2. Build all docker images. the list of all docker images will be found in [Docker Images](https://github.com/OmarAbdelSamea/fossology/wiki/18-List-of-Docker-Images) wiki page
      3. `cd ..`
 
 5. run `kubectl apply -f k8s/`

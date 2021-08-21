@@ -117,7 +117,8 @@ For microservice architecture each agent has its own conf file inside its contai
 | Ununpack            |  Dockerfile.ununpack    |
 | Web                 |  Dockerfile.web         |
 
-
+# Pull Request
+- feat(core): Microservices Architecture [#2086](https://github.com/fossology/fossology/pull/2086)
 
 # Known issues and drawbacks
 - Although containers same a decent amount of space compared to VMs, but with separate agents actually more space is used as each agent has all libraries and dependencies installed in its container.

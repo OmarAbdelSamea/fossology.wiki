@@ -6,6 +6,20 @@ Google Summer of Code '21
         <img src="https://user-images.githubusercontent.com/57943026/130320113-c0808f43-9ace-4e0a-9c37-405fd1375e5d.png" width="600">
 </p>
 
+# Table of Contents
+1. [Microservice Architecture](#microservice-architecture)
+2. [Improvements over old cluster install](#improvements-over-old-cluster-install)
+3. [Separate agents](#separate-agents)
+4. [Docker Images](#docker-images)
+5. [Too many agents ... Too many services](#too-many-agents--too-many-services)
+6. [Migrating configuration from local files to shared key-value pair storage](#migrating-configuration-from-local-files-to-shared-key-value-pair-storage)
+7. [Available agents in microservice](#available-agents-in-microservice)
+8. [List of Kubernetes manifests](#list-of-kubernetes-manifests)
+9. [List of Dockerfiles](#list-of-dockerfiles)
+10. [Pull Request](#pull-request)
+11. [Known issues and drawbacks](#known-issues-and-drawbacks)
+12. [Acknowledgments](#acknowledgments)
+13. [Contact Information](#contact-information)
 
 # Microservice Architecture
 FOSSology is an open-source license compliance software system and toolkit. As a toolkit, we can run license, copyright, and export control scans from the command line, and as a system, it provides a database and web UI to give a compliance workflow.
@@ -78,7 +92,7 @@ For microservice architecture each agent has its own conf file inside its contai
    <img src="https://user-images.githubusercontent.com/57943026/128032268-0fb2777b-70f5-4ae7-bc44-0786114fe277.png" width="800">
 </p>
 
-# Availble agents in microservice
+# Available agents in microservice
 - Ojo
 - Copyright
 - Ununpack
@@ -89,7 +103,7 @@ For microservice architecture each agent has its own conf file inside its contai
 # List of Kubernetes manifests
 
 |     Module      |                                          Manfists                                              |
-|-----------------|------------------------------------------------------------------------------------------------|
+|       ---       |                                           ---                                                  |
 | Database        |  1. db-statefuleset <br> 2. db-nodeport <br> 3. db-presistentvolumeclaim <br> 4. db-secret     |
 | Scheduler       |  1. scheudeler-deployment <br> 2. scheduler-cluterIP <br> 3. schedueler-presistentvolumeclaim  |
 | Etcd            |  1. etcd-deployment <br> 2. etcd-nodeport <br> 3. etcd-presistentvolumeclaim                   |
@@ -106,7 +120,7 @@ For microservice architecture each agent has its own conf file inside its contai
 # List of Dockerfiles
 
 |        Module       |        Dockerfile       |
-|---------------------|-------------------------|
+|        ---          |            ---          |
 | Packages base image |  Dockerfile.pkg         |
 | Scheduler           |  Dockerfile.scheduler   |
 | Ojo                 |  Dockerfile.ojo         |
@@ -126,6 +140,16 @@ The old build system ununpack and adj2nest agent are in the same package, which 
 - Scheduler doesn't tolerate for possible errors in configuration retrieved from etcd which would lead to some errors when there's missing data.
 - If a new agent is added when etcd is not running the configuration won't be added which in return would make the scheduler not aware of this agent
 - fossy user has read write permissions on `/root/.kube` folder inside the scheduler container to be able to use kubectl commands from inside the container to communicate with the agents
+
+# Deliverbeles
+| Tasks    | Completed     | Remarks    |
+| :---:          |    :---:      |    :---:      |
+| Dockerfile template     | ✔️ | Dockerfiles for all modules and 6 agents |
+| Sepetrating agents    | ✔️  | Separate container for each agent and Scheduler core code is modified to work with separate agents |
+| Kubernetes Manfists | ✔️ | Kubernetes deployments, services, and pvcs are provided  |
+| Kubernetes Config Maps and Secrets | ✔️ | Kubernetes config maps for env variables and secretes for database username and password |
+| ETCD setup | ✔️ | ETCD Kubernetes deployments, service and pvc. Scheduler core code is modified to get data from etcd instead of conf files |
+| Docker and Kubernetes test | ❌ | Will be provided after confirmation upon the initial version of the project |
 
 # Acknowledgments 
 Google summer of code is the best experience I had in my college years till now. I have worked on large scale and industry grade projects with talented people who are devoting their time for the Open Source community.<br>

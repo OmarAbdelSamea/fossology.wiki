@@ -149,7 +149,7 @@ The old build system ununpack and adj2nest agent are in the same package, which 
 | Kubernetes Manfists | ✔️ | Kubernetes deployments, services, and pvcs are provided  |
 | Kubernetes Config Maps and Secrets | ✔️ | Kubernetes config maps for env variables and secretes for database username and password |
 | ETCD setup | ✔️ | ETCD Kubernetes deployments, service and pvc. Scheduler core code is modified to get data from etcd instead of conf files |
-| Docker and Kubernetes test | ❌ | Will be provided after confirmation upon the initial version of the project |
+| Docker and Kubernetes test | ❌ | Will be provided upon confirmation from the community on the initial version of the project |
 
 # Acknowledgments 
 Google summer of code is the best experience I had in my college years till now. I have worked on large scale and industry grade projects with talented people who are devoting their time for the Open Source community.<br>

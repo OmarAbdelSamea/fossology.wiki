@@ -157,11 +157,11 @@ Special thanks for my mentors Gaurav Mishra, Michael C. Jaeger, Anupam Ghosh, Kl
 Also, I want to give a special thank to my fellow student developers. You're so talented and hardworking, I learned from all of you and I'm glad that I had the opportunity to be part of this community.
 
 # Contact Information
-- [LinkedIn](https://www.linkedin.com/in/hastagab/)
-- [GitHub](https://github.com/hastagAB)
+- [LinkedIn](https://www.linkedin.com/in/omarmohamed1999/)
+- [GitHub](https://github.com/OmarAbdelSamea)
 <br>
 
-[![](https://img.shields.io/badge/Made%20With%20❤️%20By-OmarAbdelSamea-blue)](https://github.com/hastagAB)  [![](https://img.shields.io/badge/Welcome%20From-Egypt-red)](https://github.com/hastagAB)
+[![](https://img.shields.io/badge/Made%20With%20❤️%20By-OmarAbdelSamea-blue)](https://github.com/OmarAbdelSamea)  [![](https://img.shields.io/badge/Hello%20From-Egypt-red)](https://github.com/OmarAbdelSamea)
 <p align="center">
    <img src="https://user-images.githubusercontent.com/57943026/130336315-b8be103d-b557-43de-bb57-9c0f52e74876.png" width="1000" />
 </p>

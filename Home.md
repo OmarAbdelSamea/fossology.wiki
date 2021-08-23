@@ -30,7 +30,7 @@ And that is what the project has accomplished. with the use of the latest cloud 
 </p>
 
 # Improvements over old cluster install
-- Modules are installed in containers instead of VMs which save space, time and allows to use all modern cloud technologies like Docker and kubernets and CI/CD tools like Jenkins, Travis CI and GitHub actions.
+- Modules are installed in containers instead of VMs which save space, time and allows to use all modern cloud technologies like Docker and Kubernetes and CI/CD tools like Jenkins, Travis CI and GitHub actions.
 - The ability to install agents separately and install only required agents. the system identifies available agents and modify the scheduler configuration and UI accordingly
 - Easy installation using Kubernetes, just with simple `kubectl` command. the cluster will be up and running in a couple of minutes vs the old install, which required creating VM for each module and establishing SSH communication between all machines, which would take a couple of hours. 
 - Easy scaling in or out using Kubernetes services, any agent could be scaled up when need dynamically using some simple commands.
@@ -62,7 +62,7 @@ WORKDIR /fossology_packages/fossology
 
 COPY --from=builder /fossology_packages/fossology/packages /fossology_packages/fossology/packages
 ```
-to create the other images scheduler, agent, web, etc.. `fossology/packages` is used as base image for a multistage build and the appropiate debian package is copied to the container along with `fossology-common` package which contains all the libraries.
+to create the other images scheduler, agent, web, etc.. `fossology/packages` is used as base image for a multistage build and the appropriate debian package is copied to the container along with `fossology-common` package which contains all the libraries.
 
 ```dockerfile
 FROM fossology/packages:latest as builder
@@ -87,7 +87,7 @@ To avoid using a service for each agent, which would be more than 25 services if
 </p>
 
 # Migrating configuration from local files to shared key-value pair storage
-For microservice architecture each agent has its own conf file inside its container. FOSSology hosts need to be hardcoded in the scheduler container before deployment. To solve this, all conf files are added to a key-value pair database. The selected DB system is [etcd](https://etcd.io/) for each new agent added, it interfaces with etcd using RESTful API. The agent will open its conf file and start making a proper PUT request to add configuration in etcd and the agent will add the host details.
+For microservice architecture, each agent has its conf file inside its container. FOSSology hosts need to be hardcoded in the scheduler container before deployment. To solve this, all conf files are added to a key-value pair database. The selected DB system is [etcd](https://etcd.io/) for each new agent added, it interfaces with etcd using RESTful API. The agent will open its conf file and start making a proper PUT request to add configuration in etcd and the agent will add the host details.
 <p align="center">
    <img src="https://user-images.githubusercontent.com/57943026/130365426-8408cc8e-1d5a-49c6-9f4b-817f582afd20.png" width="800">
 </p>
@@ -133,9 +133,11 @@ For microservice architecture each agent has its own conf file inside its contai
 
 # Pull Request
 - feat(core): Microservices Architecture [#2086](https://github.com/fossology/fossology/pull/2086)
-
+- docs(microservices): Intro & reports weeks1 - 4 [#3](https://github.com/fossology/gsoc/pull/3)
+- docs(microservice): added weekly reports 5 - 9 [#23](https://github.com/fossology/gsoc/pull/23)
+- docs(microservices): Intro & reports weeks1 - 4 [#28](https://github.com/fossology/gsoc/pull/28)
 # Known issues and drawbacks
-- Although containers same a decent amount of space compared to VMs, but with separate agents actually more space is used as each agent has all libraries and dependencies installed in its container.
+- Although containers same a decent amount of space compared to VMs, but with separate agents more space is used as each agent has all libraries and dependencies installed in its container.
 The old build system ununpack and adj2nest agent are in the same package, which leads to using the same image for both containers, but this issue is solved in the new build system developed in GSoC'21.
 - Scheduler doesn't tolerate possible errors in configuration retrieved from etcd which would lead to some errors when there's missing data.
 - If a new agent is added when etcd is not running the configuration won't be added which in return would make the scheduler not aware of this agent.
@@ -145,7 +147,7 @@ The old build system ununpack and adj2nest agent are in the same package, which 
 | Tasks    | Completed     | Remarks    |
 | :---:          |    :---:      |    :---:      |
 | Dockerfile template     | ✔️ | Dockerfiles for all modules and 6 agents |
-| Sepetrating agents    | ✔️  | Separate container for each agent and Scheduler core code is modified to work with separate agents |
+| Separating agents    | ✔️  | Separate container for each agent and Scheduler core code is modified to work with separate agents |
 | Kubernetes Manfists | ✔️ | Kubernetes deployments, services, and pvcs are provided  |
 | Kubernetes Config Maps and Secrets | ✔️ | Kubernetes config maps for env variables and secretes for database username and password |
 | ETCD setup | ✔️ |ETCD Kubernetes deployments, service and pvc. Scheduler core code is modified to get data from etcd instead of conf files|

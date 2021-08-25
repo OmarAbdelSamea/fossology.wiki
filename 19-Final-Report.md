@@ -135,7 +135,7 @@ For microservice architecture, each agent has its conf file inside its container
 - feat(core): Microservices Architecture [#2086](https://github.com/fossology/fossology/pull/2086)
 - docs(microservices): Intro & reports weeks1 - 4 [#3](https://github.com/fossology/gsoc/pull/3)
 - docs(microservice): added weekly reports 5 - 9 [#23](https://github.com/fossology/gsoc/pull/23)
-- docs(microservices): Intro & reports weeks1 - 4 [#28](https://github.com/fossology/gsoc/pull/28)
+- docs(microservices): added week 10 and setup [#28](https://github.com/fossology/gsoc/pull/28)
 # Known issues and drawbacks
 - Although containers same a decent amount of space compared to VMs, but with separate agents more space is used as each agent has all libraries and dependencies installed in its container.
 The old build system ununpack and adj2nest agent are in the same package, which leads to using the same image for both containers, but this issue is solved in the new build system developed in GSoC'21.

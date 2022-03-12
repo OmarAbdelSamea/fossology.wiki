@@ -15,7 +15,7 @@
      3. `cd ..`
 
 5. run `kubectl apply -f k8s/`
-6. got to UI
+6. go to UI
    - if you are using minikube run `minikube service web` and the UI will be opened in the default browser
 7. to delete an agent from the cluster run `bash k8s/fo_delete.sh -a <agent-name>`
  

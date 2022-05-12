@@ -26,7 +26,7 @@ fossology/ununpack
 ##### Tag
 fossology/wgetagent
 ##### Build Command 
-`docker build -f Dockerfile.wgetagnet . -t fossology/wgetagent:latest`
+`docker build -f Dockerfile.wgetagent . -t fossology/wgetagent:latest`
 - #### nomos
 ##### Tag
 fossology/nomos
